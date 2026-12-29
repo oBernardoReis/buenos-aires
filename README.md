@@ -27,7 +27,7 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Obelisco](https://commons.wikimedia.org/wiki/File:Buenos_Aires_(20234294752).jpg), Rodrigo Paredes, CC BY 2.0
   - [Sorvete](https://commons.wikimedia.org/wiki/File:Ice_Cream_dessert_02.jpg), Lotus Head, CC BY-SA 3.0
   - [Asado](https://commons.wikimedia.org/wiki/File:Asado_argentino_a_la_parrilla_con_chorizos_y_achuras.jpg), Aleposta, CC BY-SA 4.0
-  - [Chow mein](https://commons.wikimedia.org/wiki/File:Chow_mein_con_carne_y_verduras_-_Restaurante_chino_«Mimi»_de_Puerto_Iguazú.jpg), Horacio Cambeiro, CC BY-SA 3.0
+  - [Choripán](https://commons.wikimedia.org/wiki/File:Choripán_de_Argentina.jpg), Horacio Cambeiro, CC BY 3.0
   - [Ezeiza](https://commons.wikimedia.org/wiki/File:EZE_Terminal_A_1.jpg), Andrzej Otrębski, CC BY-SA 4.0
   - [Palermo Soho](https://commons.wikimedia.org/wiki/File:A_cobblestoned_street_in_Palermo_Soho.jpg), Brian Barbutti, CC BY 2.0
   - [Plaza Serrano](https://commons.wikimedia.org/wiki/File:Plaza_Cortazar_1.jpg), Omar Uran, CC BY 2.0
@@ -50,5 +50,5 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Empanadas](https://commons.wikimedia.org/wiki/File:Empanadas_salteñas.jpg), travelwayoflife, CC BY-SA 2.0
   - [Sorrentinos](https://commons.wikimedia.org/wiki/File:Sorrentinos_(pasta_argentina).jpg), Tubby3, CC BY-SA 4.0
   - [Café com medialunas](https://commons.wikimedia.org/wiki/File:Café_y_medialunas_en_Buenos_Aires.jpg), Ivanmartinez, CC BY-SA 3.0
-  - [Guioza](https://commons.wikimedia.org/wiki/File:煎饺_Fried_Pork_Dumplings_-_Camy,_Melbourne.jpg), avlxyz, CC BY-SA 2.0
+  - [Costela](https://commons.wikimedia.org/wiki/File:Boston_Market_BBQ_Ribs_close_up_(27988017902).jpg), Willis Lam, CC BY-SA 2.0
   - [Sorvete de doce de leite](https://commons.wikimedia.org/wiki/File:DulceDeLecheHelado.jpg), blmurch, CC BY 2.0
