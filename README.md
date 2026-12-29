@@ -52,3 +52,4 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Café com medialunas](https://commons.wikimedia.org/wiki/File:Café_y_medialunas_en_Buenos_Aires.jpg), Ivanmartinez, CC BY-SA 3.0
   - [Costela](https://commons.wikimedia.org/wiki/File:Boston_Market_BBQ_Ribs_close_up_(27988017902).jpg), Willis Lam, CC BY-SA 2.0
   - [Sorvete de doce de leite](https://commons.wikimedia.org/wiki/File:DulceDeLecheHelado.jpg), blmurch, CC BY 2.0
+  - [Drink](https://commons.wikimedia.org/wiki/File:Negroni_served_in_Vancouver_BC.jpg), Geoff Peters, CC BY 2.0
