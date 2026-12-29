@@ -38,7 +38,8 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Pizza](https://commons.wikimedia.org/wiki/File:Pizza_with_mozzarella_(argentine_style).jpg), Victor Manuel Giordano, CC BY-SA 4.0
   - [Bairro Chino](https://commons.wikimedia.org/wiki/File:Barrio_Chino_de_Buenos_Aires_2025_11.jpg), ProtoplasmaKid, CC BY-SA 4.0
   - [Galerías Pacífico](https://commons.wikimedia.org/wiki/File:Galerías_Pacífico_Buenos_Aires.jpg), Jrivell, CC BY-SA 3.0
-  - [Jardim Japonês](https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_Jardín_Japonés_-_200806a.jpg), Luis Argerich, CC BY 2.0
+  - [Jardim Botânico](https://commons.wikimedia.org/wiki/File:Jardín_Botánico_Carlos_Thays_Buenos_Aires.jpg), Jrivell, CC BY-SA 3.0
+  - [Estádio do River](https://commons.wikimedia.org/wiki/File:The_Mas_Monumental_after_its_expansion_with_the_new_stands_directly_on_the_pitch_in_spring_2023_during_a_match_between_River_Plate_and_Unión_de_Santa_Fe.jpg), Vincenzo.togni, CC BY 4.0
   - [Milanesa](https://commons.wikimedia.org/wiki/File:Chicken_milanesa_of_Argentina.jpg), Federico L., CC BY-SA 3.0
   - [Alto Palermo](https://commons.wikimedia.org/wiki/File:Alto_Palermo_(Avenida_Santa_Fe).jpg), Elsapucai, domínio público
   - [Café](https://commons.wikimedia.org/wiki/File:Cafeconleche.jpg), Jeremy Keith, CC BY 2.0
