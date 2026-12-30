@@ -197,7 +197,7 @@ async function grupo(base,RELAYS,eu,ADM,mudou){
 }
 
 (()=>{
-const V='b79ac686bb',SALT='2OUbKVQP5jTnTrjxOJYPMA==',ADM='4adbe1aa9698659b9dd549df3bc0047774cdb24509db4c2b82c177a6c31b5deb',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
+const V='b2b742d566',SALT='2OUbKVQP5jTnTrjxOJYPMA==',ADM='4adbe1aa9698659b9dd549df3bc0047774cdb24509db4c2b82c177a6c31b5deb',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
 const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b64=a=>{let s='';for(const x of a)s+=String.fromCharCode(x);return btoa(s)},b64u=a=>b64(a).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,solo=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
 /* no iPhone o ícone guarda o próprio link, com o código e a ficha da pessoa; no Android vale o manifesto */
