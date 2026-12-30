@@ -6,7 +6,7 @@
 <title>Buenos Aires</title>
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline';img-src 'self' data:;font-src 'self';connect-src 'self' https://api.open-meteo.com wss://relay.damus.io wss://nos.lol wss://relay.primal.net wss://nostr.mom wss://offchain.pub wss://relay.nostr.band;manifest-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'self' 'unsafe-inline';img-src 'self' data:;font-src 'self';connect-src 'self' https://api.open-meteo.com https://open.er-api.com wss://relay.damus.io wss://nos.lol wss://relay.primal.net wss://nostr.mom wss://offchain.pub wss://relay.nostr.band;manifest-src 'self';worker-src 'self';base-uri 'none';form-action 'none'">
 <meta name="theme-color" content="#0c0c0e">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -66,6 +66,8 @@ h1{font-size:47px;line-height:.98;font-weight:800;font-stretch:116%;letter-spaci
 .lb{position:absolute;left:0;top:0;font-size:13px;font-weight:600;color:#ffffffc9;white-space:nowrap;text-shadow:0 0 4px var(--bg),0 0 8px var(--bg);transition:opacity .25s}
 .pin{position:absolute;left:-22px;top:-22px;width:44px;height:44px;display:grid;place-content:center;pointer-events:none;touch-action:none}.pin[data-p] span{pointer-events:auto;position:relative}.pin[data-p] span::before{content:"";position:absolute;inset:-7px;border-radius:50%}
 .pin span{width:30px;height:30px;border-radius:50%;display:grid;place-content:center;background:#fff;color:#141414;font-size:14px;font-weight:700;line-height:1;box-shadow:0 3px 10px #0007;transition:transform .3s var(--e),background .2s}.pin.done span{background:color-mix(in srgb,var(--bg) 50%,#fff);color:#fff}.pin.on span{transform:scale(1.5);background:#ffd257;color:#141414}.pin.hq span{border-radius:10px;background:#141414;color:#fff}
+#eu{position:absolute;left:-11px;top:-11px;width:22px;height:22px;border-radius:50%;background:#2f7bff;border:4px solid #fff;box-shadow:0 3px 10px #0008;z-index:8000}
+.aj{color:#ffd257!important}.lo{display:block;width:100%;height:46px;text-align:center;font-weight:650}
 #cards{position:absolute;left:0;right:0;bottom:calc(94px + var(--sab));display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:12px 22px}
 .cd{flex:0 0 calc(100% - 26px);scroll-snap-align:center;scroll-snap-stop:always;position:relative;border-radius:28px;padding:9px}.cd .rw{width:calc(100% - 74px)}.cd .go{position:absolute;right:11px;top:50%;width:66px;height:60px;margin-top:-30px;flex-direction:column;gap:0}.cd .go i{font-size:13px;font-weight:650;color:inherit}
 #gmm,#fit{position:absolute;right:14px;bottom:calc(200px + var(--sab))}#fit{bottom:calc(254px + var(--sab))}#cr{position:absolute;left:16px;right:180px;bottom:calc(206px + var(--sab));font-size:12px;line-height:1.3;color:#ffffff8f;pointer-events:none}
@@ -195,7 +197,7 @@ async function grupo(base,RELAYS,eu,ADM,mudou){
 }
 
 (()=>{
-const SALT='2OUbKVQP5jTnTrjxOJYPMA==',ADM='4adbe1aa9698659b9dd549df3bc0047774cdb24509db4c2b82c177a6c31b5deb',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
+const V='b79ac686bb',SALT='2OUbKVQP5jTnTrjxOJYPMA==',ADM='4adbe1aa9698659b9dd549df3bc0047774cdb24509db4c2b82c177a6c31b5deb',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
 const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b64=a=>{let s='';for(const x of a)s+=String.fromCharCode(x);return btoa(s)},b64u=a=>b64(a).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,solo=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
 /* no iPhone o ícone guarda o próprio link, com o código e a ficha da pessoa; no Android vale o manifesto */
@@ -206,7 +208,7 @@ let inst=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst
 const ks={},key=c=>ks[c=norm(c)]=ks[c]||conta(c);
 async function conta(code){const k=await sub.importKey('raw',te.encode(code),'PBKDF2',false,['deriveBits']);return new Uint8Array(await sub.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:un(SALT),iterations:600000},k,512))}
 const chefe=async a=>NS.pub(new Uint8Array(await sub.deriveBits({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('buenos-aires adm')},await sub.importKey('raw',a,'HKDF',false,['deriveBits']),256)))===ADM;
-let bin=null;const pack=()=>bin=bin||fetch('app.bin').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{bin=null;throw e});
+let bin=null;const pack=()=>bin=bin||fetch('app.bin?v='+V).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{bin=null;throw e});
 async function open_(k){const a=new Uint8Array(await pack()),ck=await sub.importKey('raw',k.slice(0,32),'AES-GCM',false,['decrypt']);return JSON.parse(td.decode(await sub.decrypt({name:'AES-GCM',iv:a.slice(0,12)},ck,a.slice(12))))}
 /* a pessoa: o nome e uma chave só dela, criados no primeiro acesso e guardados no celular */
 async function nova(n){const k=await sub.generateKey(EC,true,['deriveBits']),j=await sub.exportKey('jwk',k.privateKey);return{n,d:j.d,x:j.x,y:j.y}}
@@ -220,7 +222,7 @@ function vale(s,quem){if(quem)mem('adm',quem);const a=mem('adm')||'o adm';
  if(s==='dentro'){mem('in','1');mem('out',null);g.hidden=true;document.getElementById('app')?.removeAttribute('inert');if(!window.casa)abre()}
  else if(s==='espera'){mem('in',null);er.textContent='';tela(`Pedido enviado. Assim que ${a} liberar, o roteiro abre aqui.`,false)}
  else{mem('out',pro.id);mem('nome',eu.n);limpa();try{history.replaceState(null,'',location.pathname)}catch{}location.reload()}}
-function abre(){window.claude={use:api.use};window.casa={ios,solo,novato,link:()=>location.origin+location.pathname+'#'+nice(code),instalar:async()=>{if(!inst)return false;inst.prompt();const r=await inst.userChoice;inst=null;return r.outcome==='accepted'},pode:()=>!!inst,adm:api.adm,fora:api.fora,pedidos:api.pedidos,remover:api.remover,liberar:api.liberar,ouvir:api.ouvir,info:api.info};
+function abre(){const mudou=!!mem('v')&&mem('v')!==V;mem('v',V);window.claude={use:api.use};window.casa={ios,solo,novato,mudou,link:()=>location.origin+location.pathname+'#'+nice(code),instalar:async()=>{if(!inst)return false;inst.prompt();const r=await inst.userChoice;inst=null;return r.outcome==='accepted'},pode:()=>!!inst,adm:api.adm,fora:api.fora,pedidos:api.pedidos,remover:api.remover,liberar:api.liberar,ouvir:api.ouvir,info:api.info};
  document.body.insertAdjacentHTML('afterbegin',app.html);const s=document.createElement('script');s.textContent=app.js;document.body.append(s)}
 async function entra(n){
  try{if(!app||kc!==code){const m=norm(mem('code'))===code&&mem('k');k=m?un(m):await key(code);kc=code;try{app=await open_(k)}catch(e){if(!m||e?.name!=='OperationError')throw e;mem('k',null);k=await key(code);app=await open_(k)}}}
@@ -245,7 +247,13 @@ F.c.addEventListener('input',()=>{const v=nice(F.c.value);if(v!==F.c.value)F.c.v
  if(volta){const m=await entra(eu.n);if(m){tela(PEDE,true);er.textContent=m}}else if(code){pack().catch(()=>{});key(code)}})();
 /* link aberto por cima da mesma aba: recomeça com ele */
 addEventListener('hashchange',()=>{if(!window.casa||/\.[^~]/.test(location.hash))location.reload()});
-if('serviceWorker'in navigator&&!window.__nosw)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+/* versão nova no ar: entra sozinha, com o app aberto, assim que a pessoa para de mexer por uns segundos */
+{const sw='serviceWorker'in navigator&&!window.__nosw?navigator.serviceWorker:null,poe=v=>sw.register('sw.js?v='+v,{updateViaCache:'none'}).then(r=>!!r,()=>false);let nova='',falhou=false,mexeu=Date.now(),t0=0;
+ if(sw)addEventListener('load',()=>poe(V).then(()=>sw.ready).then(r=>r.active?.postMessage('resto')));if(sw)sw.addEventListener('controllerchange',()=>sw.controller?.postMessage('resto'));
+ ['pointerdown','touchmove','wheel','keydown','input'].forEach(n=>addEventListener(n,()=>{mexeu=Date.now()},{passive:true,capture:true}));
+ const calmo=()=>document.hidden||Date.now()-mexeu>3500&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName||''),olha=async()=>{if(document.hidden||nova||navigator.onLine===false)return;try{const j=await(await fetch('v.json?'+Date.now(),{cache:'no-store'})).json();if(!/^[0-9a-f]{10}$/.test(j.v)||j.v===V||sessionStorage.getItem('ba2027-tentou')===j.v+Math.floor(Date.now()/3e5))return;nova=j.v;t0=Date.now();if(sw)falhou=!await poe(nova)}catch{nova=''}};
+ setInterval(()=>{if(!nova)return;const ok=!sw||falhou&&!sw.controller||sw.controller?.scriptURL.endsWith('v='+nova);if(ok&&calmo()){sessionStorage.setItem('ba2027-tentou',nova+Math.floor(Date.now()/3e5));nova='';window.casa?.guarda?.();location.reload()}else if(!ok&&Date.now()-t0>6e4)nova=''},500);
+ setTimeout(olha,2500);setInterval(olha,30e3);document.addEventListener('visibilitychange',olha);addEventListener('online',olha)}
 })();
 </script>
 </body>
