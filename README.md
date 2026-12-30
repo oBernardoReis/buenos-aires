@@ -53,3 +53,5 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Costela](https://commons.wikimedia.org/wiki/File:Boston_Market_BBQ_Ribs_close_up_(27988017902).jpg), Willis Lam, CC BY-SA 2.0
   - [Sorvete de doce de leite](https://commons.wikimedia.org/wiki/File:DulceDeLecheHelado.jpg), blmurch, CC BY 2.0
   - [Drink](https://commons.wikimedia.org/wiki/File:Negroni_served_in_Vancouver_BC.jpg), Geoff Peters, CC BY 2.0
+  - [Paleta](https://commons.wikimedia.org/wiki/File:Paleta_de_hielo_de_sandía.jpg), Ehécatl Cabrera, CC BY-SA 4.0
+  - [Alfajor](https://commons.wikimedia.org/wiki/File:Alfajor_chocolate_negro.jpg), Melu Rogi, CC BY-SA 2.0
