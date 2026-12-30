@@ -182,8 +182,8 @@ async function grupo(base,RELAYS,eu,ADM,mudou){
  addEventListener('pagehide',()=>beat(true));setInterval(pub_,2e4);
 
  /* ---- clima de Buenos Aires, direto da Open-Meteo ---- */
- const WMO=c=>c<2?'sol':c<3?'parcial':c<50||c>70&&c<78?'nublado':c>94?'tempestade':'chuva';let wt=0;
- async function weather(){if(document.hidden||st!=='dentro'||Date.now()-wt<6e5)return;const old=wt;wt=Date.now();try{const j=await(await fetch('https://api.open-meteo.com/v1/forecast?latitude=-34.59&longitude=-58.41&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=14')).json(),d=j.daily,days={};d.time.forEach((t,i)=>days[t]={lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i],p:d.precipitation_probability_max[i],c:WMO(d.weather_code[i])});clima={at:Date.now(),now:{t:j.current.temperature_2m,c:WMO(j.current.weather_code)},days};tell('weather')}catch{wt=old;setTimeout(weather,6e4)}}
+ const WMO=c=>c<2?'sol':c<3?'parcial':c<50||c>70&&c<78?'nublado':c>94?'tempestade':'chuva';let wt=0,wf=0;
+ async function weather(){if(document.hidden||st!=='dentro'||Date.now()-wt<6e5)return;const old=wt;wt=Date.now();try{const j=await(await fetch('https://api.open-meteo.com/v1/forecast?latitude=-34.59&longitude=-58.41&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=14')).json(),d=j.daily,days={};d.time.forEach((t,i)=>days[t]={lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i],p:d.precipitation_probability_max[i],c:WMO(d.weather_code[i])});clima={at:Date.now(),now:{t:j.current.temperature_2m,c:WMO(j.current.weather_code)},days};wf=0;tell('weather')}catch{wt=old;setTimeout(weather,Math.min(6e4,4e3*3**wf++))}}
  setInterval(weather,6e4);
 
  /* quem já entrou uma vez abre na hora, com a última lista guardada; quem chega agora espera a resposta de um servidor */
@@ -195,7 +195,7 @@ async function grupo(base,RELAYS,eu,ADM,mudou){
 }
 
 (()=>{
-const SALT='kkIlt/eD1r3kEgD4gYdVjw==',ADM='0f05c2993b602a7166bff7016ea8f2d6305c575a4e6c7ed8a0ab54eb19a5c8d1',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
+const SALT='2OUbKVQP5jTnTrjxOJYPMA==',ADM='4adbe1aa9698659b9dd549df3bc0047774cdb24509db4c2b82c177a6c31b5deb',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
 const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b64=a=>{let s='';for(const x of a)s+=String.fromCharCode(x);return btoa(s)},b64u=a=>b64(a).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,solo=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
 /* no iPhone o ícone guarda o próprio link, com o código e a ficha da pessoa; no Android vale o manifesto */
@@ -243,6 +243,8 @@ F.c.addEventListener('input',()=>{const v=nice(F.c.value);if(v!==F.c.value)F.c.v
  if(!adm&&hx&&hx[0]!=='~'&&norm(hx).length===12){bt.disabled=true;const a=(await key(hx)).slice(0,32);if(await chefe(a)){adm=a;mem('a',b64(a))}bt.disabled=false}
  if(code)url();
  if(volta){const m=await entra(eu.n);if(m){tela(PEDE,true);er.textContent=m}}else if(code){pack().catch(()=>{});key(code)}})();
+/* link aberto por cima da mesma aba: recomeça com ele */
+addEventListener('hashchange',()=>{if(!window.casa||/\.[^~]/.test(location.hash))location.reload()});
 if('serviceWorker'in navigator&&!window.__nosw)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 })();
 </script>
