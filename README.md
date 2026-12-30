@@ -55,3 +55,4 @@ Roteiro de viagem em grupo, em português. O conteúdo é cifrado e só abre com
   - [Drink](https://commons.wikimedia.org/wiki/File:Negroni_served_in_Vancouver_BC.jpg), Geoff Peters, CC BY 2.0
   - [Paleta](https://commons.wikimedia.org/wiki/File:Paleta_de_hielo_de_sandía.jpg), Ehécatl Cabrera, CC BY-SA 4.0
   - [Alfajor](https://commons.wikimedia.org/wiki/File:Alfajor_chocolate_negro.jpg), Melu Rogi, CC BY-SA 2.0
+  - [Café no pátio](https://commons.wikimedia.org/wiki/File:Table,_chair_and_coffee_cups_-_Flickr_-_Matthew_Paul_Argall.jpg), Matthew Paul Argall, CC BY 2.0
