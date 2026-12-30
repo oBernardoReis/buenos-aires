@@ -84,7 +84,9 @@ h1{font-size:47px;line-height:.98;font-weight:800;font-stretch:116%;letter-spaci
 textarea,input{width:100%;border:0;border-radius:18px;background:#ffffff1f;padding:15px 16px;font-size:17px;outline-offset:0}textarea{display:block;margin-top:10px;min-height:54px;field-sizing:content;resize:none}::placeholder{color:#ffffffa6;opacity:1}
 .al{display:grid;grid-template-columns:60px minmax(0,1fr) 20px;gap:14px;align-items:center;min-height:78px;padding:9px 0;border-bottom:1px solid var(--line)}.al:last-child{border:0}.al img{width:60px;height:60px;border-radius:17px;object-fit:cover}.al b{display:block;font-weight:650}.al small{font-size:15px;color:var(--soft)}.al .ic{color:var(--soft)}
 .dy{display:grid;grid-template-columns:minmax(0,1fr) 26px 50px 88px;gap:10px;align-items:center;min-height:50px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}.dy b{font-weight:650;text-align:right}.dy span:nth-of-type(2){color:var(--soft);text-align:right}
-.ps{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px}.ps span{display:inline-flex;align-items:center;gap:9px;font-weight:600}.ps small{color:var(--soft);font-weight:500}.nm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:16px}.nm .go{padding:0 24px}
+.pe{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:66px;padding:9px 0;border-bottom:1px solid var(--line)}.pe b{display:block;font-weight:650}.pe em{font-style:normal;font-size:13px;font-weight:650;padding:1px 7px 2px;border-radius:8px;background:#ffd257;color:#141414;vertical-align:1px}.pe small{display:block;font-size:15px;color:var(--soft)}.pt{position:relative}.pt .av{width:40px;height:40px;font-size:16px}.pt.on::after{content:"";position:absolute;right:-1px;bottom:-1px;width:11px;height:11px;border-radius:50%;background:#4ade80;border:2.5px solid color-mix(in srgb,var(--bg) 90%,#fff);box-sizing:content-box}
+.tb{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 15px;border-radius:22px;background:#ffffff24;font-size:15px;font-weight:650;white-space:nowrap}.tb.w{background:#fff;color:#141414}.tb.o{width:44px;padding:0}.tb.sure{background:#e5484d;color:#fff}.bs{display:flex;gap:8px}#who2{position:relative}#who2.pd::after{content:"";position:absolute;right:0;top:0;width:12px;height:12px;border-radius:50%;background:#ffd257;box-shadow:0 0 0 2px #0006}
+.nm{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;margin-top:16px}.nm .go{padding:0 24px}
 details{margin-top:30px;font-size:14px;color:var(--soft);overflow-wrap:anywhere}summary{min-height:44px;display:flex;align-items:center;cursor:pointer}details a{text-decoration:underline}
 #toast{position:absolute;z-index:90;left:50%;top:calc(66px + var(--sat));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);padding:12px 18px;border-radius:22px;background:#fff;color:#141414;font-weight:600;text-align:center;box-shadow:0 10px 30px #0007;animation:in .32s var(--e)}@keyframes in{from{opacity:0;transform:translate(-50%,-14px)}}
 
@@ -98,82 +100,149 @@ details{margin-top:30px;font-size:14px;color:var(--soft);overflow-wrap:anywhere}
 @media(max-height:620px){.pg header{padding-top:84px}h1{font-size:40px}}
 @media(prefers-reduced-motion:reduce){*,::before,::after{animation:none!important;transition:none!important}}
 
-.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}.go.b{background:#ffffff24;color:#fff}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:16px}.go.b{background:#ffffff24;color:#fff}.ri.p{grid-template-columns:24px minmax(0,1fr);min-height:64px}.ri.p>b{text-align:left}
 #gate{position:fixed;inset:0;z-index:200;overflow:auto;display:flex;flex-direction:column;justify-content:flex-end;padding:40px 22px calc(34px + var(--sab));background:#1b1434 url(img/c-qui.webp) center top/cover no-repeat}
-#gate::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 26%,#1b1434e6 66%,#1b1434)}#gate>*{position:relative;width:100%;max-width:400px;margin-inline:auto}
-#gate p{margin:12px auto 0;color:#ffffffc9}#gate form{display:grid;gap:10px;margin-top:24px}#gate input{height:58px;text-align:center;font-size:20px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}#gate .go{height:58px;width:100%}#gate .er{min-height:24px;margin-top:10px;color:#ffd257;font-weight:600;text-align:center}
+#gate::before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 26%,#1b1434e6 62%,#1b1434)}#gate>*{position:relative;width:100%;max-width:400px;margin-inline:auto}
+#gate p{margin:12px auto 0;color:#ffffffd6;font-weight:500;text-wrap:pretty}#gate form{display:grid;gap:10px;margin-top:22px}#gate input{height:58px;font-size:19px;font-weight:600}#gate input::placeholder{font-weight:500}#gate [name=c]{letter-spacing:.05em;text-transform:uppercase}#gate [name=c]::placeholder{letter-spacing:0;text-transform:none}#gate .go{height:58px;width:100%}#gate .er{min-height:24px;margin-top:10px;color:#ffd257;font-weight:600}
 </style>
 </head>
 <body>
-<div id="gate" hidden><h1>Buenos Aires</h1><p>Digite o código do grupo para abrir o roteiro.</p><form><input name="c" aria-label="Código do grupo" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="XXXX-XXXX-XXXX"><button class="go">Entrar</button></form><p class="er" role="alert"></p></div>
+<div id="gate" hidden><h1>Buenos Aires</h1><p></p><form><input name="n" aria-label="Seu nome" maxlength="24" autocomplete="given-name" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Seu nome"><input name="c" aria-label="Código do grupo" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="Código do grupo"><button class="go">Entrar</button></form><p class="er" role="alert"></p></div>
 <script src="ns.min.js"></script>
 <script>
-/* Grupo: cada marcação, nota e nome vira um registro cifrado com o código do grupo.
-   Os servidores (rede aberta Nostr) só guardam e repassam texto cifrado; vale sempre a mudança mais recente. */
-async function grupo(secret,RELAYS){
- const te=new TextEncoder(),td=new TextDecoder(),sub=crypto.subtle,ik=await sub.importKey('raw',secret,'HKDF',false,['deriveBits']);
- const hk=async i=>new Uint8Array(await sub.deriveBits({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('buenos-aires '+i)},ik,256));
- const ek=await sub.importKey('raw',await hk('cifra'),'AES-GCM',false,['encrypt','decrypt']),mk=await sub.importKey('raw',await hk('caminho'),{name:'HMAC',hash:'SHA-256'},false,['sign']),sk=await hk('assinatura'),pub=NS.pub(sk);
+/* Grupo: cada marcação, nota e nome vira um registro cifrado. Os servidores (rede aberta Nostr) só guardam e repassam texto cifrado; vale sempre a mudança mais recente.
+   Quem tem o código chega à portaria, e enquanto ninguém saiu o grupo conversa ali mesmo. Quando o adm tira alguém, ele assina uma lista nova e troca a chave
+   da conversa, entregue só a quem ficou. Quem saiu não lê nem escreve mais, e o código sozinho não traz ninguém de volta: a pessoa pede, o adm libera. */
+async function grupo(base,RELAYS,eu,ADM,mudou){
+ const te=new TextEncoder(),td=new TextDecoder(),sub=crypto.subtle,EC={name:'ECDH',namedCurve:'P-256'},hex=a=>[...a].map(b=>b.toString(16).padStart(2,'0')).join('');
  const b64=a=>{let s='';for(const x of a)s+=String.fromCharCode(x);return btoa(s)},un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
- const lock=async o=>{const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await sub.encrypt({name:'AES-GCM',iv},ek,te.encode(JSON.stringify(o)))),r=new Uint8Array(12+c.length);r.set(iv);r.set(c,12);return b64(r)};
- const unlock=async t=>{const a=un(t);return JSON.parse(td.decode(await sub.decrypt({name:'AES-GCM',iv:a.slice(0,12)},ek,a.slice(12))))};
- const tag=async p=>[...new Uint8Array(await sub.sign('HMAC',mk,te.encode(p)))].slice(0,16).map(b=>b.toString(16).padStart(2,'0')).join('');
- const DOC=30078,AO_VIVO=20078,OK=/^(checks|notes|people)\/[\w.~:@+-]{1,120}$/,KEY='ba2027-s';
- let store={};try{store=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
- let kt=0;const keep=()=>{clearTimeout(kt);kt=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(store))}catch{}},120)};
+ const hk=async(raw,i)=>new Uint8Array(await sub.deriveBits({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('buenos-aires '+i)},await sub.importKey('raw',raw,'HKDF',false,['deriveBits']),256));
+ const aes=raw=>sub.importKey('raw',raw,'AES-GCM',false,['encrypt','decrypt']);
+ const seal=async(k,a)=>{const iv=crypto.getRandomValues(new Uint8Array(12)),c=new Uint8Array(await sub.encrypt({name:'AES-GCM',iv},k,a)),r=new Uint8Array(12+c.length);r.set(iv);r.set(c,12);return b64(r)};
+ const unseal=async(k,t)=>{const a=un(t);return new Uint8Array(await sub.decrypt({name:'AES-GCM',iv:a.slice(0,12)},k,a.slice(12)))};
+ const lock=(k,o)=>seal(k,te.encode(JSON.stringify(o))),unlock=async(k,t)=>JSON.parse(td.decode(await unseal(k,t)));
+ const sala=async raw=>{const sk=await hk(raw,'assinatura'),mk=await sub.importKey('raw',await hk(raw,'caminho'),{name:'HMAC',hash:'SHA-256'},false,['sign']);return{ek:await aes(await hk(raw,'cifra')),sk,pub:NS.pub(sk),tag:async p=>hex(new Uint8Array(await sub.sign('HMAC',mk,te.encode(p))).slice(0,16))}};
+ const ecdh=async(k,x)=>new Uint8Array(await sub.deriveBits({name:'ECDH',public:await sub.importKey('raw',un(x),EC,false,[])},k,256)),dono=async x=>'p_'+hex(new Uint8Array(await sub.digest('SHA-256',un(x)))).slice(0,20);
+ const DOC=30078,AO_VIVO=20078,OK=/^(checks|notes|people)\/[\w.~:@+-]{1,120}$/,KEY='ba2027-s',LISTA='ba2027-r',ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k));localStorage.setItem(k,JSON.stringify(v))}catch{return null}};
+ const porta=await sala(base),adm=ADM.s?await hk(ADM.s,'adm'):null;
+ let store=ls(KEY)||{};let kt=0;const keep=()=>{clearTimeout(kt);kt=setTimeout(()=>ls(KEY,store),120)};
+ if(store['people/'+eu.id]?.n!==eu.n||!store['people/'+eu.id]?.x){store['people/'+eu.id]={n:eu.n,at:Date.now(),x:eu.x};keep()}
  const subs={},wait=new Map(),R=RELAYS.map(u=>({u,n:0,have:{}})),up=()=>R.some(r=>r.ready);let clima=null;
  const docs=c=>Object.entries(store).filter(([p])=>p.startsWith(c+'/')).map(([p,v])=>({id:p.slice(c.length+1),data:()=>v}));
  const tell=c=>{const w=c==='weather',s={metadata:{fromCache:w?!clima:!up(),hasPendingWrites:false},docs:w?(clima?[{id:'ba',data:()=>clima}]:[]):docs(c)};if(w&&!clima)return;(subs[c]||[]).forEach(f=>f(s))},all=()=>['checks','notes','people'].forEach(tell);
  const newer=(a,b)=>!b||a.at>b.at||a.at===b.at&&JSON.stringify(a)>JSON.stringify(b);
- const stamp={};async function make(p,v){const d=await tag(p),t=Math.max(Math.floor(Date.now()/1000),(stamp[p]||0)+1);stamp[p]=t;return NS.sign({pubkey:pub,created_at:t,kind:DOC,tags:[['d',d]],content:await lock({p,v})},sk)}
- const post=(r,ev)=>{try{r.ws.send(JSON.stringify(['EVENT',ev]));return true}catch{return false}};
- async function got(r,ev){if(!ev||ev.pubkey!==pub)return;let o;try{o=await unlock(ev.content)}catch{return}
-  if(ev.kind===AO_VIVO)return peer(o);const {p,v}=o;if(!OK.test(p||'')||!v||typeof v!=='object'||!Number.isFinite(v.at)||v.at>Date.now()+864e5)return;stamp[p]=Math.max(stamp[p]||0,ev.created_at);
+ const stamp={};async function make(s,p,v){const d=await s.tag(p),t=Math.max(Math.floor(Date.now()/1000),(stamp[p]||0)+1);stamp[p]=t;return NS.sign({pubkey:s.pub,created_at:t,kind:DOC,tags:[['d',d]],content:await lock(s.ek,{p,v})},s.sk)}
+ const say_=(r,m)=>{try{r.ws.send(JSON.stringify(m));return true}catch{return false}},post=(r,ev)=>say_(r,['EVENT',ev]),open=r=>r.ws?.readyState===1;
+ /* espera o primeiro servidor aceitar */
+ const manda=(L,ev)=>new Promise((ok,no)=>{let left=L.length;const t=setTimeout(()=>{wait.delete(ev.id);no({code:'unavailable'})},12e3);wait.set(ev.id,y=>{if(y){clearTimeout(t);setTimeout(()=>wait.delete(ev.id),5e3);ok()}else if(--left<1){clearTimeout(t);wait.delete(ev.id);no({code:'unavailable'})}});L.forEach(r=>post(r,ev))});
+
+ /* ---- lista do adm ---- */
+ let anel=null,anelEv=null,cur=porta,st='',ns=0,fio=Promise.resolve(),ouve=null;const fila={};let pronto_;const pronto=new Promise(r=>pronto_=r);
+ const avisa=s=>{if(s===st)return;st=s;pronto_(s);R.forEach(r=>{if(open(r)&&(r.a||s==='dentro'))assina(r)});mudou(s,anel?.n||'')};
+ async function ler(ev){if(!ev||ev.pubkey!==ADM.pub)return false;if(anelEv&&ev.id===anelEv.id)return true;if(!NS.ok(ev))return false;let o;try{o=await unlock(porta.ek,ev.content)}catch{return false}
+  if(!(o?.e>=1)||!o.m||!o.out)return false;if(anel&&!(o.e>anel.e||o.e===anel.e&&o.at>anel.at))return true;
+  let g=null;if(adm)g=await hk(ADM.s,'sala '+o.e);else if(o.m[eu.id]&&!o.out[eu.id])try{g=await unseal(await aes(await hk(await ecdh(eu.k,o.x),`entrega ${o.e} ${eu.id}`)),o.m[eu.id][1])}catch{}
+  const s=g&&await sala(g),troca=(s?.pub||'')!==(cur?.pub||'');anel=o;anelEv=ev;ls(LISTA,ev);cur=s;Object.keys(fila).forEach(i=>{if(o.m[i]||o.out[i])delete fila[i]});
+  if(troca)R.forEach(r=>{r.have={};r.ready=false});const novo=g?'dentro':o.out[eu.id]?'fora':'espera';if(novo===st)R.forEach(r=>{if(open(r))assina(r)});else avisa(novo);if(st==='dentro'&&!troca)all();for(const k of [...P.keys()])if(!o.m[k])P.delete(k);pub_();ouve?.();if(adm&&!o.m[eu.id])setTimeout(()=>{if(!anel.m[eu.id])assinar(anel.e,{...anel.m,[eu.id]:[eu.x]},anel.out).catch(()=>{})},1500);return true}
+ const na=f=>fio=fio.then(f).catch(()=>false);
+ async function assinar(e,m,out){const L=R.filter(open);if(!L.length)throw{code:'unavailable'};const eph=await sub.generateKey(EC,true,['deriveBits']),x=b64(new Uint8Array(await sub.exportKey('raw',eph.publicKey))),g=await hk(ADM.s,'sala '+e),M={};
+  for(const i in m)M[i]=[m[i][0],await seal(await aes(await hk(await ecdh(eph.privateKey,m[i][0]),`entrega ${e} ${i}`)),g)];
+  const ev=NS.sign({pubkey:ADM.pub,created_at:Math.max(Math.floor(Date.now()/1000),(anelEv?.created_at||0)+1),kind:DOC,tags:[['d',await porta.tag('lista')]],content:await lock(porta.ek,{e,at:Math.max(Date.now(),(anel?.at||0)+1),n:eu.n,x,m:M,out})},adm);await manda(L,ev);await na(()=>ler(ev))}
+ const remover=async ids=>{const m=anel?{...anel.m}:Object.fromEntries(docs('people').filter(d=>d.data().x).map(d=>[d.id,[d.data().x]])),gira=!anel||ids.some(i=>m[i]);m[eu.id]=[eu.x];ids=ids.filter(i=>i!==eu.id);ids.forEach(i=>delete m[i]);await assinar((anel?.e||0)+(gira?1:0),m,{...anel?.out,...Object.fromEntries(ids.map(i=>[i,1]))})};
+ const liberar=async i=>{if(fila[i])await assinar(anel.e,{...anel.m,[eu.id]:[eu.x],[i]:[fila[i].x]},anel.out)};
+ /* pedidos de entrada: só o celular do adm escuta a portaria depois da primeira saída */
+ async function pedido(ev){if(!anel||ev?.pubkey!==porta.pub)return;let o;try{o=await unlock(porta.ek,ev.content)}catch{return}const i=String(o.p||'').slice(7),v=o.v;if(!/^people\/p_/.test(o.p||'')||!v?.x||!v.n||i===eu.id||anel.m[i]||anel.out[i]||await dono(v.x).catch(()=>'')!==i)return;
+  const nova=!fila[i];if(nova||v.at>fila[i].at)fila[i]={n:String(v.n).slice(0,24),at:+v.at||0,x:v.x};ouve?.(nova?fila[i].n:'')}
+
+ /* ---- marcações, notas e nomes ---- */
+ async function got(r,ev){const s=cur;if(!s||!ev||ev.pubkey!==s.pub)return;let o;try{o=await unlock(s.ek,ev.content)}catch{return}
+  if(ev.kind===AO_VIVO)return peer(o);const {p,v}=o;if(!OK.test(p||'')||!v||typeof v!=='object'||!Number.isFinite(v.at)||v.at>Date.now()+864e5)return;if(p.startsWith('people/')&&(!v.x||await dono(v.x).catch(()=>'')!==p.slice(7)))return;if(s!==cur)return;stamp[p]=Math.max(stamp[p]||0,ev.created_at);
   if(!r.have[p]||newer(v,r.have[p]))r.have[p]=v;if(newer(v,store[p])){store[p]=v;keep();if(r.ready)tell(p.split('/')[0])}}
  /* um servidor que não tem algum registro recebe de volta */
- async function heal(r){for(const p of Object.keys(store)){if(!r.ready)return;if(!r.have[p]||newer(store[p],r.have[p])){post(r,await make(p,store[p]));r.have[p]=store[p];await new Promise(k=>setTimeout(k,160))}}}
- function dial(r){if(r.ws&&r.ws.readyState<2||navigator.onLine===false)return;clearTimeout(r.t);let q=Promise.resolve(),ws;try{ws=r.ws=new WebSocket(r.u)}catch{return}const die=setTimeout(()=>{if(!r.ready)ws.close()},9000);
-  ws.onopen=()=>{ws.send(JSON.stringify(['REQ','g',{kinds:[DOC],authors:[pub],limit:500},{kinds:[AO_VIVO],authors:[pub],since:Math.floor(Date.now()/1000)-70}]))};
-  ws.onmessage=e=>{if(r.ws!==ws)return;let m;try{m=JSON.parse(e.data)}catch{return}r.seen=Date.now();
-   if(m[0]==='EVENT')q=q.then(()=>got(r,m[2]));else if(m[0]==='EOSE')q=q.then(()=>{clearTimeout(die);r.n=0;r.ready=true;all();heal(r);beat()});else if(m[0]==='OK'){const w=wait.get(m[1]);if(w)w(!!m[2])}else if(m[0]==='CLOSED')ws.close()};
-  ws.onclose=ws.onerror=()=>{if(r.ws!==ws)return;clearTimeout(die);const was=r.ready;r.ready=false;r.ws=null;r.have={};if(was&&!up())all();r.t=setTimeout(()=>dial(r),document.hidden?6e4:Math.min(45e3,900*2**r.n++))}}
- const redial=force=>R.forEach(r=>{if(force&&r.ws){const w=r.ws;r.ws=null;r.ready=false;r.have={};try{w.close()}catch{}}r.n=0;dial(r)});let hid=0;
+ async function heal(r){const s=cur;for(const p of Object.keys(store)){if(!r.ready||s!==cur)return;if(!r.have[p]||newer(store[p],r.have[p])){const v=store[p];post(r,await make(s,p,v));r.have[p]=v;await new Promise(k=>setTimeout(k,160))}}}
+ /* cada servidor: a lista do adm sempre; a conversa do grupo só para quem está dentro */
+ function assina(r){if(!open(r))return;if(st==='dentro'&&cur){if(r.g!==cur.pub){if(r.sg)say_(r,['CLOSE',r.sg]);r.g=cur.pub;r.sg='g'+ ++ns;r.ready=false;r.have={};say_(r,['REQ',r.sg,{kinds:[DOC],authors:[cur.pub],limit:500},{kinds:[AO_VIVO],authors:[cur.pub],since:Math.floor(Date.now()/1000)-70}])}
+   if(adm&&anel&&!r.p){r.p=1;say_(r,['REQ','p',{kinds:[DOC],authors:[porta.pub],limit:300}])}}
+  else{if(r.sg){say_(r,['CLOSE',r.sg]);r.sg=r.g='';r.ready=false}if(st==='espera'&&r.b!==eu.id){r.b=eu.id;make(porta,'people/'+eu.id,store['people/'+eu.id]).then(ev=>post(r,ev))}}}
+ let dt=0;const decide=()=>{if(st||anel)return;const fim=()=>na(()=>{if(!st&&!anel)avisa('dentro')});if(R.every(r=>r.a)){clearTimeout(dt);fim()}else if(!dt)dt=setTimeout(fim,1500)};
+ function dial(r){if(r.ws&&r.ws.readyState<2||navigator.onLine===false||st==='fora')return;clearTimeout(r.t);let q=Promise.resolve(),ws;try{ws=r.ws=new WebSocket(r.u)}catch{return}const die=setTimeout(()=>{if(!r.a)ws.close()},9000);
+  ws.onopen=()=>{Object.assign(r,{a:false,g:'',sg:'',p:0,b:'',la:0});say_(r,['REQ','a',{kinds:[DOC],authors:[ADM.pub],limit:1}]);if(st==='dentro')assina(r)};
+  ws.onmessage=e=>{if(r.ws!==ws)return;let m;try{m=JSON.parse(e.data)}catch{return}r.seen=Date.now();const [k,s,ev]=m;
+   if(k==='EVENT')q=q.then(()=>s==='a'?na(()=>ler(ev)).then(y=>{if(y)r.la=Math.max(r.la,ev.created_at)}):s==='p'?pedido(ev):got(r,ev));
+   else if(k==='EOSE')q=q.then(()=>{if(s==='a'){r.a=true;clearTimeout(die);r.n=0;if(anelEv&&r.la<anelEv.created_at)post(r,anelEv);decide();if(st)assina(r)}else if(s===r.sg&&!r.ready){r.ready=true;all();heal(r);beat()}});
+   else if(k==='OK'){const w=wait.get(s);if(w)w(!!ev)}else if(k==='CLOSED'&&(s==='a'||s===r.sg))ws.close()};
+  ws.onclose=ws.onerror=()=>{if(r.ws!==ws)return;clearTimeout(die);const was=r.ready;r.ready=r.a=false;r.ws=null;r.have={};if(was&&!up())all();r.t=setTimeout(()=>dial(r),document.hidden?6e4:Math.min(45e3,900*2**r.n++))}}
+ const redial=force=>R.forEach(r=>{if(force&&r.ws){const w=r.ws;r.ws=null;r.ready=r.a=false;r.have={};try{w.close()}catch{}}r.n=0;dial(r)});let hid=0;
  document.addEventListener('visibilitychange',()=>{if(document.hidden){hid=Date.now();beat(true)}else{redial(Date.now()-hid>25e3);weather();beat()}});addEventListener('online',()=>{redial(true);weather()});addEventListener('offline',()=>{R.forEach(r=>r.ready=false);all()});
- /* quem está com o app aberto */
+
+ /* ---- quem está com o app aberto ---- */
  const P=new Map();let mine=null,onp=null,bt=0;const pub_=()=>{const t=Date.now();for(const [k,p] of P)if(t-p.t>75e3)P.delete(k);if(onp&&mine)onp({peers:[{peer:mine.u,isMe:true,sameTab:true,kind:'viewer',presence:mine},...[...P.values()].map(p=>({peer:p.u,isMe:false,sameTab:false,kind:'viewer',guest:true,presence:{u:p.u,n:p.n}}))]})};
- function peer(o){if(!mine||!o.u||o.u===mine.u||!(Math.abs(Date.now()-o.t)<12e4))return;const k=String(o.u).slice(0,60),nova=!P.has(k);if(o.off)P.delete(k);else P.set(k,{u:k,n:String(o.n||'').slice(0,24),t:Date.now()});pub_();if(nova&&!o.off)beat()}
- async function beat(off){if(!mine||!up())return;clearTimeout(bt);if(!off)bt=setTimeout(beat,3e4);const ev=NS.sign({pubkey:pub,created_at:Math.floor(Date.now()/1000),kind:AO_VIVO,tags:[],content:await lock({...mine,t:Date.now(),off:!!off})},sk);R.forEach(r=>{if(r.ready){post(r,ev);const s=Date.now();setTimeout(()=>{if(r.ready&&r.ws&&(r.seen||0)<s&&!document.hidden)r.ws.close()},14e3)}});pub_()}
+ function peer(o){if(!mine||!o.u||o.u===mine.u||anel&&!anel.m[o.u]||!(Math.abs(Date.now()-o.t)<12e4))return;const k=String(o.u).slice(0,60),nova=!P.has(k);if(o.off)P.delete(k);else P.set(k,{u:k,n:String(o.n||'').slice(0,24),t:Date.now()});pub_();if(nova&&!o.off)beat()}
+ async function beat(off){if(!mine||!up()||!cur)return;clearTimeout(bt);if(!off)bt=setTimeout(beat,3e4);const s=cur,ev=NS.sign({pubkey:s.pub,created_at:Math.floor(Date.now()/1000),kind:AO_VIVO,tags:[],content:await lock(s.ek,{...mine,t:Date.now(),off:!!off})},s.sk);R.forEach(r=>{if(r.ready){post(r,ev);const s=Date.now();setTimeout(()=>{if(r.ready&&r.ws&&(r.seen||0)<s&&!document.hidden)r.ws.close()},14e3)}});pub_()}
  addEventListener('pagehide',()=>beat(true));setInterval(pub_,2e4);
- /* clima de Buenos Aires, direto da Open-Meteo */
+
+ /* ---- clima de Buenos Aires, direto da Open-Meteo ---- */
  const WMO=c=>c<2?'sol':c<3?'parcial':c<50||c>70&&c<78?'nublado':c>94?'tempestade':'chuva';let wt=0;
- async function weather(){if(document.hidden||Date.now()-wt<6e5)return;const old=wt;wt=Date.now();try{const j=await(await fetch('https://api.open-meteo.com/v1/forecast?latitude=-34.59&longitude=-58.41&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=14')).json(),d=j.daily,days={};d.time.forEach((t,i)=>days[t]={lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i],p:d.precipitation_probability_max[i],c:WMO(d.weather_code[i])});clima={at:Date.now(),now:{t:j.current.temperature_2m,c:WMO(j.current.weather_code)},days};tell('weather')}catch{wt=old;setTimeout(weather,6e4)}}
- setInterval(weather,6e4);weather();redial();
- const db={collection:c=>({onSnapshot(f){(subs[c]=subs[c]||[]).push(f);if(c==='weather')tell(c);else if(up())tell(c);return()=>{subs[c]=subs[c].filter(x=>x!==f)}}}),
-  doc:p=>({async set(v){if(!OK.test(p))throw{code:'invalid_argument'};v=JSON.parse(JSON.stringify(v));const k=store[p];if(k&&v.at<=k.at&&JSON.stringify(k)!==JSON.stringify(v))v.at=k.at+1;const L=R.filter(r=>r.ready);if(!L.length)throw{code:'unavailable'};store[p]=v;keep();tell(p.split('/')[0]);const ev=await make(p,v);
-   await new Promise((ok,no)=>{let left=L.length;const t=setTimeout(()=>{wait.delete(ev.id);no({code:'unavailable'})},12e3);wait.set(ev.id,y=>{if(y){clearTimeout(t);setTimeout(()=>wait.delete(ev.id),5e3);ok()}else if(--left<1){clearTimeout(t);wait.delete(ev.id);no({code:'unavailable'})}});L.forEach(r=>{r.have[p]=v;post(r,ev)})})}})};
+ async function weather(){if(document.hidden||st!=='dentro'||Date.now()-wt<6e5)return;const old=wt;wt=Date.now();try{const j=await(await fetch('https://api.open-meteo.com/v1/forecast?latitude=-34.59&longitude=-58.41&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=America%2FArgentina%2FBuenos_Aires&forecast_days=14')).json(),d=j.daily,days={};d.time.forEach((t,i)=>days[t]={lo:d.temperature_2m_min[i],hi:d.temperature_2m_max[i],p:d.precipitation_probability_max[i],c:WMO(d.weather_code[i])});clima={at:Date.now(),now:{t:j.current.temperature_2m,c:WMO(j.current.weather_code)},days};tell('weather')}catch{wt=old;setTimeout(weather,6e4)}}
+ setInterval(weather,6e4);
+
+ /* quem já entrou uma vez abre na hora, com a última lista guardada; quem chega agora espera a resposta de um servidor */
+ {const ev=ls(LISTA);if(ev)await ler(ev);else if(eu.antes)avisa('dentro')}redial();pronto.then(()=>weather());
+ const db={collection:c=>({onSnapshot(f){(subs[c]=subs[c]||[]).push(f);if(c==='weather'){tell(c);weather()}else if(up())tell(c);return()=>{subs[c]=subs[c].filter(x=>x!==f)}}}),
+  doc:p=>({async set(v){if(!OK.test(p))throw{code:'invalid_argument'};v=JSON.parse(JSON.stringify(v));if(p==='people/'+eu.id){v.x=eu.x;eu.n=v.n;eu.salva?.(v.n)}const k=store[p];if(k&&v.at<=k.at&&JSON.stringify(k)!==JSON.stringify(v))v.at=k.at+1;const L=R.filter(r=>r.ready);if(!L.length)throw{code:'unavailable'};store[p]=v;keep();tell(p.split('/')[0]);const ev=await make(cur,p,v);L.forEach(r=>r.have[p]=v);await manda(L,ev)}})};
  const room={onPeers(f){onp=f;pub_()},async presence(p){mine={u:p.u,n:p.n};await beat()}};
- return{use:async n=>({db,room})[n]||null,info:()=>R.map(r=>[r.u,!!r.ready])};
+ return{use:async n=>({db,room})[n]||null,info:()=>R.map(r=>[r.u,!!r.ready]),pronto,st:()=>st,adm:!!adm,fora:i=>i!==eu.id&&!!anel&&!anel.m[i],pedidos:()=>Object.entries(fila).map(([id,v])=>({id,n:v.n,at:v.at})).sort((a,b)=>a.at-b.at),remover,liberar,ouvir:f=>{ouve=f}};
 }
 
 (()=>{
-const SALT='kkIlt/eD1r3kEgD4gYdVjw==',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),er=g.querySelector('.er'),f=g.querySelector('form'),sub=crypto.subtle,un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),b64=a=>btoa(String.fromCharCode(...a));
+const SALT='kkIlt/eD1r3kEgD4gYdVjw==',ADM='0f05c2993b602a7166bff7016ea8f2d6305c575a4e6c7ed8a0ab54eb19a5c8d1',RELAYS=window.__relays||["wss://relay.damus.io", "wss://nos.lol", "wss://relay.primal.net", "wss://nostr.mom", "wss://offchain.pub", "wss://relay.nostr.band"],g=document.getElementById('gate'),tx=g.querySelector('p'),er=g.querySelector('.er'),f=g.querySelector('form'),bt=f.querySelector('button'),F={n:f.elements.n,c:f.elements.c},sub=crypto.subtle,te=new TextEncoder(),td=new TextDecoder(),EC={name:'ECDH',namedCurve:'P-256'};
+const un=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),b64=a=>{let s='';for(const x of a)s+=String.fromCharCode(x);return btoa(s)},b64u=a=>b64(a).replace(/\+/g,'-').replace(/\//g,'_').replace(/=/g,'');
 const ios=/iP(hone|ad|od)/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1,solo=matchMedia('(display-mode:standalone)').matches||navigator.standalone===true;
-/* no iPhone o ícone guarda o próprio link com o código; no Android vale o manifesto */
+/* no iPhone o ícone guarda o próprio link, com o código e a ficha da pessoa; no Android vale o manifesto */
 if(!ios){const l=document.createElement('link');l.rel='manifest';l.href='app.webmanifest';document.head.append(l)}
-const mem=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch{return ''}},norm=t=>String(t||'').toUpperCase().replace(/O/g,'0').replace(/[IL]/g,'1').replace(/[^0-9A-Z]/g,'').slice(0,12),nice=t=>norm(t).replace(/(.{4})(?=.)/g,'$1-');
+const mem=(k,v)=>{k='ba2027-'+k;try{if(v===undefined)return localStorage.getItem(k)||'';if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch{return ''}},norm=t=>String(t||'').toUpperCase().replace(/O/g,'0').replace(/[IL]/g,'1').replace(/[^0-9A-Z]/g,'').slice(0,12),nice=t=>norm(t).replace(/(.{4})(?=.)/g,'$1-'),nome=t=>String(t||'').replace(/\s+/g,' ').trim().slice(0,24);
+const limpa=()=>{try{Object.keys(localStorage).filter(k=>k.startsWith('ba2027')&&!/^ba2027-(out|nome|adm)$/.test(k)).forEach(k=>localStorage.removeItem(k))}catch{}};
 let inst=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();inst=e});
-async function key(code){const k=await sub.importKey('raw',new TextEncoder().encode(norm(code)),'PBKDF2',false,['deriveBits']);return new Uint8Array(await sub.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:un(SALT),iterations:600000},k,512))}
+const ks={},key=c=>ks[c=norm(c)]=ks[c]||conta(c);
+async function conta(code){const k=await sub.importKey('raw',te.encode(code),'PBKDF2',false,['deriveBits']);return new Uint8Array(await sub.deriveBits({name:'PBKDF2',hash:'SHA-256',salt:un(SALT),iterations:600000},k,512))}
+const chefe=async a=>NS.pub(new Uint8Array(await sub.deriveBits({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(32),info:te.encode('buenos-aires adm')},await sub.importKey('raw',a,'HKDF',false,['deriveBits']),256)))===ADM;
 let bin=null;const pack=()=>bin=bin||fetch('app.bin').then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).catch(e=>{bin=null;throw e});
-async function open_(k){const a=new Uint8Array(await pack()),ck=await sub.importKey('raw',k.slice(0,32),'AES-GCM',false,['decrypt']);return JSON.parse(new TextDecoder().decode(await sub.decrypt({name:'AES-GCM',iv:a.slice(0,12)},ck,a.slice(12))))}
-async function start(k,code,app){mem('ba2027-k',b64(k));mem('ba2027-code',nice(code));try{history.replaceState(null,'','#'+nice(code))}catch{}
- window.claude=await grupo(k.slice(32),RELAYS);window.casa={code:nice(code),ios,solo,link:()=>location.origin+location.pathname+'#'+nice(code),instalar:async()=>{if(!inst)return false;inst.prompt();const r=await inst.userChoice;inst=null;return r.outcome==='accepted'},pode:()=>!!inst};
- g.hidden=true;document.body.insertAdjacentHTML('afterbegin',app.html);const s=document.createElement('script');s.textContent=app.js;document.body.append(s)}
-async function enter(code){const k=await key(code);let app;try{app=await open_(k)}catch(e){if(e?.name==='OperationError')return 'Código não confere.';return 'Sem conexão. Tente de novo.'}await start(k,code,app);return ''}
-f.addEventListener('submit',async e=>{e.preventDefault();const c=norm(f.c.value),b=f.querySelector('button');if(c.length<12){er.textContent='O código tem 12 letras e números.';return}b.disabled=true;b.textContent='Abrindo';er.textContent='';er.textContent=await enter(c);b.disabled=false;b.textContent='Entrar'});
-f.c.addEventListener('input',()=>{const v=nice(f.c.value);if(v!==f.c.value)f.c.value=v;er.textContent=''});
-(async()=>{const h=norm(decodeURIComponent(location.hash.slice(1))),code=h.length===12?h:norm(mem('ba2027-code')),k=mem('ba2027-k');
- if(code&&k&&norm(mem('ba2027-code'))===code){try{const a=await open_(un(k));return start(un(k),code,a)}catch(e){if(e?.name==='OperationError'){mem('ba2027-k',null)}else{g.hidden=false;f.c.value=nice(code);er.textContent='Sem conexão. Tente de novo.';return}}}
- if(code){const m=await enter(code);if(!m)return;er.textContent=m;f.c.value=nice(code)}g.hidden=false})();
+async function open_(k){const a=new Uint8Array(await pack()),ck=await sub.importKey('raw',k.slice(0,32),'AES-GCM',false,['decrypt']);return JSON.parse(td.decode(await sub.decrypt({name:'AES-GCM',iv:a.slice(0,12)},ck,a.slice(12))))}
+/* a pessoa: o nome e uma chave só dela, criados no primeiro acesso e guardados no celular */
+async function nova(n){const k=await sub.generateKey(EC,true,['deriveBits']),j=await sub.exportKey('jwk',k.privateKey);return{n,d:j.d,x:j.x,y:j.y}}
+async function pessoa(e){const r=new Uint8Array(65);r[0]=4;r.set(un(e.x),1);r.set(un(e.y),33);return{id:'p_'+[...new Uint8Array(await sub.digest('SHA-256',r))].slice(0,10).map(b=>b.toString(16).padStart(2,'0')).join(''),n:e.n,x:b64(r),k:await sub.importKey('jwk',{kty:'EC',crv:'P-256',d:e.d,x:e.x,y:e.y,ext:true},EC,false,['deriveBits'])}}
+let code='',k=null,kc='',eu=null,adm=null,app=null,api=null,pro=null,ult=null,novato=false;
+const guarda=()=>{mem('eu',JSON.stringify(eu));mem('nome',eu.n);url()},url=()=>{try{history.replaceState(history.state,'','#'+nice(code)+(ios&&!solo&&eu?'.~'+b64u(te.encode(JSON.stringify({...eu,...(adm?{a:b64(adm)}:{})}))):''))}catch{}};
+const tela=(t,campos)=>{tx.textContent=t;f.hidden=!campos;F.c.hidden=!!code;g.hidden=false;document.getElementById('app')?.toggleAttribute('inert',true)};
+const PEDE='Escreva seu nome para entrar. Ele aparece no que você marcar.';
+/* dentro, esperando o adm ou fora do grupo */
+function vale(s,quem){if(quem)mem('adm',quem);const a=mem('adm')||'o adm';
+ if(s==='dentro'){mem('in','1');mem('out',null);g.hidden=true;document.getElementById('app')?.removeAttribute('inert');if(!window.casa)abre()}
+ else if(s==='espera'){mem('in',null);er.textContent='';tela(`Pedido enviado. Assim que ${a} liberar, o roteiro abre aqui.`,false)}
+ else{mem('out',pro.id);mem('nome',eu.n);limpa();try{history.replaceState(null,'',location.pathname)}catch{}location.reload()}}
+function abre(){window.claude={use:api.use};window.casa={ios,solo,novato,link:()=>location.origin+location.pathname+'#'+nice(code),instalar:async()=>{if(!inst)return false;inst.prompt();const r=await inst.userChoice;inst=null;return r.outcome==='accepted'},pode:()=>!!inst,adm:api.adm,fora:api.fora,pedidos:api.pedidos,remover:api.remover,liberar:api.liberar,ouvir:api.ouvir,info:api.info};
+ document.body.insertAdjacentHTML('afterbegin',app.html);const s=document.createElement('script');s.textContent=app.js;document.body.append(s)}
+async function entra(n){
+ try{if(!app||kc!==code){const m=norm(mem('code'))===code&&mem('k');k=m?un(m):await key(code);kc=code;try{app=await open_(k)}catch(e){if(!m||e?.name!=='OperationError')throw e;mem('k',null);k=await key(code);app=await open_(k)}}}
+ catch(e){app=null;if(e?.name==='OperationError'){F.c.value=nice(code);code='';F.c.hidden=false;return 'Código não confere.'}return 'Sem conexão. Tente de novo.'}
+ mem('k',b64(k));mem('code',nice(code));
+ if(!eu){novato=true;eu=await nova(n);guarda()}else url();
+ if(!api){pro=await pessoa(eu);try{localStorage.setItem('ba2027-me',JSON.stringify(pro.id));const G=JSON.parse(localStorage.getItem('ba2027-g')||'{}');G[pro.id]={n:eu.n,at:G[pro.id]?.at||Date.now()};localStorage.setItem('ba2027-g',JSON.stringify(G))}catch{}
+  const a=await grupo(k.slice(32),RELAYS,{...pro,antes:mem('in')==='1',salva:n=>{eu.n=n;guarda()}},{pub:ADM,s:adm},(s,q)=>{ult=[s,q];if(api)vale(s,q)});api=a;if(ult)vale(...ult)}
+ if(!api.st()&&await Promise.race([api.pronto,new Promise(r=>setTimeout(r,12e3))])===undefined)return 'Sem conexão com o grupo. Tentando de novo.';return ''}
+f.addEventListener('submit',async e=>{e.preventDefault();if(bt.disabled)return;const n=nome(F.n.value);if(!n){er.textContent='Escreva seu nome.';F.n.focus();return}if(!code){const c=norm(F.c.value);if(c.length<12){er.textContent='O código tem 12 letras e números.';F.c.focus();return}code=c}
+ bt.disabled=true;bt.textContent='Entrando';er.textContent='';er.textContent=await entra(n);bt.disabled=false;bt.textContent='Entrar'});
+F.c.addEventListener('input',()=>{const v=nice(F.c.value);if(v!==F.c.value)F.c.value=v;er.textContent=''});F.n.addEventListener('input',()=>er.textContent='');
+(async()=>{let hc='',hx='';try{[hc='',hx='']=decodeURIComponent(location.hash.slice(1)).split('.')}catch{}
+ try{eu=JSON.parse(mem('eu')||'null')}catch{}const fora=mem('out');if(fora&&!eu)limpa();
+ const h=norm(hc);code=h.length===12?h:norm(mem('code'));if(code.length!==12)code='';
+ /* a ficha que veio no ícone do iPhone só vale no ícone */
+ if(!eu&&solo&&hx[0]==='~')try{const o=JSON.parse(td.decode(un(hx.slice(1)))),e={n:nome(o.n),d:o.d,x:o.x,y:o.y};if((await pessoa(e)).id!==fora&&e.n){eu=e;if(o.a)mem('a',o.a);guarda()}else if(!mem('nome'))mem('nome',e.n)}catch{}
+ if(mem('a'))try{const a=un(mem('a'));if(await chefe(a))adm=a;else mem('a',null)}catch{}
+ F.n.value=eu?.n||mem('nome');const volta=code&&eu;if(!volta)tela(fora&&!eu?`Seu acesso foi encerrado. Para voltar, entre de novo e espere ${mem('adm')||'o adm'} liberar.`:PEDE,true);
+ if(!adm&&hx&&hx[0]!=='~'&&norm(hx).length===12){bt.disabled=true;const a=(await key(hx)).slice(0,32);if(await chefe(a)){adm=a;mem('a',b64(a))}bt.disabled=false}
+ if(code)url();
+ if(volta){const m=await entra(eu.n);if(m){tela(PEDE,true);er.textContent=m}}else if(code){pack().catch(()=>{});key(code)}})();
 if('serviceWorker'in navigator&&!window.__nosw)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 })();
 </script>
